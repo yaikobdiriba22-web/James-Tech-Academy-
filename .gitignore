@@ -1,0 +1,12 @@
+/vendor/
+/node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+/public/uploads/*
+!/public/uploads/.gitkeep
+composer.lock
+.idea/
+.vscode/
